@@ -1,0 +1,20 @@
+# Solve scripts (excluded from repo)
+solve.py
+flag.js
+Licensed.js
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Build artifacts
+*.o
+*.obj
+*.pdb
+*.ilk

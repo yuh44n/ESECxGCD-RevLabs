@@ -1,0 +1,11 @@
+ORG 100h
+
+MOV AX, 3
+MOV BX, 4
+CALL ADD_NUMBERS
+
+INT 3
+
+ADD_NUMBERS:    ; Procedure to add AX + BX
+ADD AX, BX
+RET

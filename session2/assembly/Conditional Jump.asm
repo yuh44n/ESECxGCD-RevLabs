@@ -1,0 +1,17 @@
+ORG 100h
+
+MOV AX, 5
+CMP AX, 5
+JE EQUAL_LABEL     ; Jump if equal
+
+MOV AX, 10
+CMP AX, 20
+JL LESS_LABEL      ; Jump if less
+
+EQUAL_LABEL:
+NOP
+
+LESS_LABEL:
+NOP
+
+INT 3
